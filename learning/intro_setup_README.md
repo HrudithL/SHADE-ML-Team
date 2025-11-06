@@ -78,6 +78,43 @@ Before starting, you'll need:
 **Issue**: "Files not found"
 - **Solution**: Verify the file path is correct. Remember that after mounting Drive, paths start with `/content/drive/MyDrive/`
 
+### Clone This Repository to Google Drive (for Colab)
+
+Follow these steps once to clone the repo into your Google Drive so all notebooks and data persist across sessions.
+
+1. Mount your Google Drive
+
+```python
+from google.colab import drive
+drive.mount('/content/drive')
+```
+
+2. Install git (if needed) and clone the repo into `MyDrive`
+
+```python
+!apt-get update -y && apt-get install -y git
+%cd /content/drive/MyDrive
+!git clone https://github.com/HrudithL/SHADE-ML-Team.git || echo "Repo exists"
+```
+
+3. Change into the repo and pull latest changes (for future sessions)
+
+```python
+%cd /content/drive/MyDrive/SHADE-ML-Team
+!git pull
+```
+
+4. Verify you are in the repo root
+
+```python
+import os
+print(os.getcwd())  # should be /content/drive/MyDrive/SHADE-ML-Team
+```
+
+Once set up, open and run any notebooks directly from this path. The standardized notebooks assume the repo lives at `/content/drive/MyDrive/SHADE-ML-Team` and use relative paths (e.g., `data/processed/`, `teams/...`).
+
+Reference: `https://github.com/HrudithL/SHADE-ML-Team`
+
 ## Section 3: Learning Basic ML
 
 ### Overview
