@@ -270,7 +270,7 @@ All packages should import without errors.
 ### File Structure Explanation
 
 ```
-1012tasks/
+ML-Team/
 ├── data/
 │   ├── raw/              # Raw weather data location
 │   └── processed/        # Processed/cleaned data location

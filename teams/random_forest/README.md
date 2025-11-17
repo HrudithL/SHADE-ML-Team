@@ -1,5 +1,7 @@
 # Random Forest Team Submission Guidelines
 
+### Preston, Garret, Anthony Do
+
 Welcome to the Random Forest team! This document outlines how to submit your completed Random Forest model for the heat risk prediction project.
 
 ## Development Notebook

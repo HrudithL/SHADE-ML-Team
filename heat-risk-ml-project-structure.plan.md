@@ -8,7 +8,7 @@ Build a comprehensive project structure for an ensemble machine learning model t
 ## Detailed File Structure
 
 ```
-1012tasks/
+ML-Team/
 ├── data/
 │   ├── raw/
 │   │   └── README.md                    # Instructions for raw data location and format

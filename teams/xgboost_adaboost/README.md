@@ -1,5 +1,7 @@
 # XGBoost/AdaBoost Team Submission Guidelines
 
+### Anthony Zhou, Prince, Sharaf
+
 Welcome to the XGBoost/AdaBoost team! This document outlines how to submit your completed XGBoost and AdaBoost models for the heat risk prediction project.
 
 ## Development Notebook

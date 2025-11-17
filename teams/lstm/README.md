@@ -1,5 +1,7 @@
 # LSTM Team Submission Guidelines
 
+### Mikhail, Jennifer, Kyler
+
 Welcome to the LSTM team! This document outlines how to submit your completed LSTM model for the heat risk prediction project.
 
 ## Development Notebook
